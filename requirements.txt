@@ -1,0 +1,6 @@
+torch
+tiktoken
+scikit-learn
+plotly
+matplotlib
+pytest
